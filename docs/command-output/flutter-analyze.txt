@@ -1,0 +1,3 @@
+$ flutter analyze
+Analyzing first_flutter_project...                              
+No issues found! (ran in 1.2s)

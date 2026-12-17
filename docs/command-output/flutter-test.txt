@@ -1,0 +1,12 @@
+$ flutter test
+00:00 +0: loading /tmp/m15107/first_flutter_project/test/widget_test.dart
+00:00 +0: /tmp/m15107/first_flutter_project/test/widget_test.dart: the sign up form is shown on launch
+00:01 +1: /tmp/m15107/first_flutter_project/test/widget_test.dart: an empty form shows the four validator messages
+00:01 +2: loading /tmp/m15107/first_flutter_project/test/validators_test.dart
+00:02 +2: /tmp/m15107/first_flutter_project/test/validators_test.dart: (setUpAll)
+00:02 +2: /tmp/m15107/first_flutter_project/test/validators_test.dart: the name must start with a capital letter
+00:02 +3: /tmp/m15107/first_flutter_project/test/validators_test.dart: the email must contain an @
+00:02 +4: /tmp/m15107/first_flutter_project/test/validators_test.dart: the password must be at least six characters
+00:02 +5: /tmp/m15107/first_flutter_project/test/validators_test.dart: the confirmation must match the password
+00:02 +6: /tmp/m15107/first_flutter_project/test/validators_test.dart: (tearDownAll)
+00:02 +6: All tests passed!
