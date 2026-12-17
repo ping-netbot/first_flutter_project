@@ -1,0 +1,14 @@
+$ flutter create --org com.amrelsherif --project-name first_flutter_project first_flutter_project
+(run once to create the project; the output below is the summary it prints)
+/tmp/m15107/create-probe/android/gradle/wrapper/gradle-wrapper.properties
+
+You may also update the Gradle version used by running
+`./gradlew wrapper --gradle-version=<COMPATIBLE_GRADLE_VERSION>`.
+
+See
+https://docs.gradle.org/current/userguide/compatibility.html#java for details
+on compatible Java/Gradle versions, and see
+https://docs.gradle.org/current/userguide/gradle_wrapper.html#sec:upgrading_wrapper
+for more details on using the Gradle Wrapper command to update the Gradle version
+used.
+
